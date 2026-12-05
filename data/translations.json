@@ -260,5 +260,16 @@
   "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.": "코딩 에이전트를 위한 로컬 동영상 편집기: Claude Code, Cursor 및 Codex용 기계 판독 가능 계약 및 MCP 서버가 포함된 41개의 FFmpeg 도구. 자르기, 자막, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 필요 없습니다.",
   "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
   "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)": "ARTEX 글로벌 에디션 — LLM 기반 다중 에이전트 자율 침투 테스트 프레임워크. 기본 언어는 영어이며, 한국어/중국어/스페인어/일본어로 전환할 수 있습니다. 승인된 방어 및 탐지 용도로만 사용 가능합니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)",
-  "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.": "모든 앱을 복제하는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 재구축하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT."
+  "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.": "모든 앱을 복제하는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 재구축하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.",
+  "Bitcoin Core integration/staging tree": "Bitcoin Core 통합/스테이징 트리",
+  "Autonomous Hacking Agent for Red Team": "레드팀을 위한 자율 해킹 에이전트",
+  "🎓 Um caminho para a educação autodidata em Ciência da Computação!": "🎓 컴퓨터 과학 분야의 자습 교육을 위한 경로!",
+  "The Open Standard for Generative UI": "생성형 UI를 위한 개방형 표준",
+  "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty": "Android 및 Linux용 경량 LXC 유사 컨테이너 런타임. 성능 저하 없이 전체 Linux 배포판을 네이티브로 실행하세요.",
+  "TradingAgents: Towards Agentic Finance Research": "TradingAgents: 에이전트 금융 연구를 향하여",
+  "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
+  "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+  "Multiplayer agent harness for teams": "팀용 멀티플레이어 에이전트 하네스",
+  "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+  "Truly independent web browser": "진정으로 독립적인 웹 브라우저"
 }
