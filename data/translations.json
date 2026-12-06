@@ -271,5 +271,10 @@
   "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
   "Multiplayer agent harness for teams": "팀용 멀티플레이어 에이전트 하네스",
   "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
-  "Truly independent web browser": "진정으로 독립적인 웹 브라우저"
+  "Truly independent web browser": "진정으로 독립적인 웹 브라우저",
+  "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar": "Apple Silicon용 지속적 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리",
+  "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.": "LLM 및 확산 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
+  "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac에서 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+  "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.": "WhatsApp용 자체 호스팅 가능한 CRM 템플릿 — 공유 받은 편지함, 연락처, 영업 파이프라인, 브로드캐스트 및 노코드 자동화. 포크하고, 브랜딩하고, 호스팅하세요.",
+  "A guide on how to use the Figma MCP server": "Figma MCP 서버 사용 방법 가이드"
 }
