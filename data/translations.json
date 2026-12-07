@@ -276,5 +276,8 @@
   "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.": "LLM 및 확산 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
   "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac에서 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
   "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.": "WhatsApp용 자체 호스팅 가능한 CRM 템플릿 — 공유 받은 편지함, 연락처, 영업 파이프라인, 브로드캐스트 및 노코드 자동화. 포크하고, 브랜딩하고, 호스팅하세요.",
-  "A guide on how to use the Figma MCP server": "Figma MCP 서버 사용 방법 가이드"
+  "A guide on how to use the Figma MCP server": "Figma MCP 서버 사용 방법 가이드",
+  "Local inference engine optimized for NVIDIA Blackwell": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+  "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
+  "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。": "웹 클라이언트 액세스를 지원하는 가벼운 크로스 플랫폼 원격 데스크톱 소프트웨어 | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
 }
