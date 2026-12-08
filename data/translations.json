@@ -279,5 +279,15 @@
   "A guide on how to use the Figma MCP server": "Figma MCP 서버 사용 방법 가이드",
   "Local inference engine optimized for NVIDIA Blackwell": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
   "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
-  "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。": "웹 클라이언트 액세스를 지원하는 가벼운 크로스 플랫폼 원격 데스크톱 소프트웨어 | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+  "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。": "웹 클라이언트 액세스를 지원하는 가벼운 크로스 플랫폼 원격 데스크톱 소프트웨어 | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+  "The Kubernetes Package Manager": "Kubernetes 패키지 관리자",
+  "Prettier is an opinionated code formatter.": "Prettier는 고집스러운 코드 포매터입니다.",
+  "Complete container management platform": "완벽한 컨테이너 관리 플랫폼",
+  "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+  "Mesh optimization library that makes meshes smaller and faster to render": "메시를 더 작게 만들고 더 빠르게 렌더링할 수 있는 메시 최적화 라이브러리",
+  "Like Prometheus, but for logs.": "프로메테우스와 비슷하지만 로그용입니다.",
+  "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.": "Kubernetes를 위한 개방형 및 확장 가능한 지속적 전달(Continuous Delivery) 솔루션. GitOps Toolkit 기반.",
+  "Free and Open Source, Distributed, RESTful Search Engine": "무료 및 오픈 소스, 분산형, RESTful 검색 엔진",
+  "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.": "모든 웹사이트를 CLI로 만들고 AI 에이전트(Claude Code, Cursor, MCP)를 위해 로그인한 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브.",
+  "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.": "Harbor는 정책, 역할 기반 액세스 제어, 취약점 스캔 및 서명을 통해 컨테이너 이미지 및 기타 OCI 아티팩트를 안전하게 관리하는 CNCF 졸업 오픈 소스 컨테이너 레지스트리입니다."
 }
