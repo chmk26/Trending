@@ -398,5 +398,12 @@
   "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity 등 에이전트를 주머니에 넣고 다니세요. 휴대폰에서 바로 실행할 수 있으며, 컴퓨터를 원격으로 제어할 수도 있습니다.",
   "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,967개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인.",
   "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.": "UI Motion Agent는 66개 이상의 정교한 전환 효과 라이브러리로, 사용자의 워크플로에 적합한 기능을 제공합니다.",
-  "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.": "LLM 및 확산 모델을 로컬에서 실행하고 훈련합니다. GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX 등을 지원합니다."
+  "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.": "LLM 및 확산 모델을 로컬에서 실행하고 훈련합니다. GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX 등을 지원합니다.",
+  "Google's Operations Research tools:": "Google의 연산 연구 도구:",
+  "Web UI for the pi coding agent": "Pi 코딩 에이전트용 웹 UI",
+  "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.": "PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로에 적합한 LLM용 마크다운/JSON으로 변환합니다.",
+  "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.": "LinkedIn을 위한 Claude 스킬. 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈길을 끄는 댓글을 작성하고, 피드를 분석하고, 게시 주기를 설정하는 12가지 Claude Code 및 Codex 스킬을 모두 터미널에서 이용할 수 있습니다. Creative Content Crafts의 콘텐츠 엔지니어링. MIT.",
+  "收录某些奇怪的视频。": "번역을 준비하지 못했습니다.",
+  "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.": "LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드투엔드 플랫폼. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자가 호스팅 가능. Apache 2.0.",
+  "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,978개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
 }
