@@ -405,5 +405,14 @@
   "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.": "LinkedIn을 위한 Claude 스킬. 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈길을 끄는 댓글을 작성하고, 피드를 분석하고, 게시 주기를 설정하는 12가지 Claude Code 및 Codex 스킬을 모두 터미널에서 이용할 수 있습니다. Creative Content Crafts의 콘텐츠 엔지니어링. MIT.",
   "收录某些奇怪的视频。": "번역을 준비하지 못했습니다.",
   "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.": "LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드투엔드 플랫폼. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자가 호스팅 가능. Apache 2.0.",
-  "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,978개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
+  "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,978개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인.",
+  "We're rebuilding and open-sourcing the world’s software from scratch.": "저희는 전 세계 소프트웨어를 처음부터 다시 구축하고 오픈 소스로 전환하고 있습니다.",
+  "A Python framework for GPU-accelerated simulation, robotics, and machine learning.": "GPU 가속 시뮬레이션, 로봇 공학 및 머신 러닝을 위한 Python 프레임워크입니다.",
+  "Robust Speech Recognition via Large-Scale Weak Supervision": "대규모 약한 감독을 통한 강력한 음성 인식",
+  "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘립니다. | 用 AI 构建你专属的新闻雷达",
+  "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.": "상담원을 모바일로 전환하세요. 실제 iPhone 및 Android 기기를 클라우드에 대규모로 배포하세요.",
+  "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).": "패치된 Chromium을 기반으로 한 오픈 소스 안티디텍트 핑거프린트 브라우저 — AI 에이전트(Claude, GPT/Codex, Antigravity 및 MCP)를 위한 격리된 프로필, 프록시 및 로컬 런타임.",
+  "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 4,009개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인.",
+  "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.": "UI 모션 에이전트, 66개의 정교한 전환 효과 라이브러리, 워크플로에 적합한 기능.",
+  "Wan: Open and Advanced Large-Scale Video Generative Models": "Wan: 개방형 고급 대규모 비디오 생성 모델"
 }
