@@ -416,5 +416,7 @@
   "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.": "UI 모션 에이전트, 66개의 정교한 전환 효과 라이브러리, 워크플로에 적합한 기능.",
   "Wan: Open and Advanced Large-Scale Video Generative Models": "Wan: 개방형 고급 대규모 비디오 생성 모델",
   "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端": "데스크톱, CLI, API 및 AI 에이전트를 위한 오픈 소스 WeChat 클라이언트 대안(OpenClaw) · 开源微信客户端",
-  "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 4,028개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인."
+  "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 4,028개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인.",
+  "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.": "RAGFlow는 에이전트 네이티브 데이터베이스입니다. 즉, 컨텍스트 인프라로 성장한 RAG(Retrieval-Augmented Generation) 엔진입니다.",
+  "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.": "Render Anything Engine: AI에게 무엇을 만들지 지시하세요. TypeScript로 작성된 동영상, 모션 그래픽, 3D 및 게임을 Solid와 Three.js를 사용하여 사용자의 GPU에서 렌더링합니다. macOS, Linux 및 Windows에서 지원됩니다."
 }
